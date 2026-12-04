@@ -1,6 +1,6 @@
 cask "ferry" do
-  version "1.0.11"
-  sha256 "57ec761cf1f474485d17a15dfdc43be9f8d91098f9ad23de6660e3798d1c3274"
+  version "1.0.12"
+  sha256 "f440f041eb11860b0ce1eadc17d722afcc3b128228201d9d26cfeb2c3dd8e1bb"
 
   url "https://download.ferrynotes.com/mac/Ferry_#{version}_universal.dmg"
   name "Ferry"
